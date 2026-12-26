@@ -1,0 +1,36 @@
+@use '../abstracts' as *;
+
+
+*{
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: $midnightcharcoal;
+  color: $cloudwhite;
+  font-family: "Manrope", sans-serif;
+  font-weight: 400;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Sora", sans-serif;
+}
+
+a,
+nav a {
+  font-family: "Manrope", sans-serif;
+  color: $cloudwhite;
+  transition: color 0.2s ease;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
